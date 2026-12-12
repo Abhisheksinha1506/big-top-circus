@@ -8,7 +8,7 @@
 
   const DATA = {
     title: "Five Act Circus",
-    subtitle: "Unofficial fan game",
+    subtitle: "Five acts. One restless crowd.",
     characters: [
       { id: "clown", name: "CLOWN", color: "#ff8a5a", perk: "+10% juggle catch window" },
       { id: "lee",   name: "RIN",   color: "#5aa7ff", perk: "+10% cannon power" },

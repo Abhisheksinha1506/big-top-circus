@@ -2,6 +2,5 @@ browser-game
 juggling
 party-game
 tightrope
-fan-game
 html5-canvas
 javascript

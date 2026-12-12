@@ -1,6 +1,6 @@
 # Five Act Circus — Overview
 
-It is the sibling project of *Anaglyph 3D* — the same circus content rendered in stereoscopic 3D.
+It is the sibling project of *Red Cyan Ringmaster* — the same circus content rendered in stereoscopic 3D.
 
 ## The game at a glance
 

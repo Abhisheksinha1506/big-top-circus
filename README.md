@@ -4,7 +4,7 @@
 
 Choose one of four performers and play a five-act show judged by the crowd.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://five-act-circus.vercel.app
 
