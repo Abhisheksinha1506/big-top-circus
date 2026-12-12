@@ -1,5 +1,7 @@
 # Big Top Circus
 
+![Concept art: Under a striped big top a human cannonball soars past a tightrope walker and a ring of fire.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Big Top Circus**, the unreleased Wii
 circus party game by Frontline Studios / Tradewest Games (build
 0.2.2380, ~April 2009). This project recreates the documented
