@@ -14,12 +14,10 @@ Per-act HUDs and an end-game screen are consistent with a
 crowd-judged scoring model (each act produces a score the crowd
 reacts to). Exact scoring formulas are unrecoverable.
 
-## The fan remake
+## The
 
 `game/` implements an original interpretation:
 
-- **Character select** — all four recovered characters, each with a
-  small perk reflecting their act spread.
 - **Five acts** — juggling (timed catches), tightrope (balance vs.
   gusts), human cannon (angle/power ballistics), tug-of-war (alternating
   mashing vs. AI pull), fire ring (jump timing).
@@ -27,7 +25,3 @@ reacts to). Exact scoring formulas are unrecoverable.
   SHOWSTOPPER / CROWD FAVORITE / POLITE APPLAUSE / BOMBED.
 - **Pure-JS sim** (`js/sim.js`) is headless-testable;
   `tests/smoke.js` exercises every act plus a full-show run.
-
-Acts omitted from the remake (elephant, panda, seal, trampoline,
-turtle) are documented in the catalog but were cut for scope; see
-`docs/KNOWN_ISSUES.md`.

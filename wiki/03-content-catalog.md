@@ -1,25 +1,17 @@
 # Content Catalog
 
-Everything below is recovered from `dvddata/Circus/` path strings —
-presence of an asset implies an implemented feature, but tuning,
-objectives, and rules are not recoverable.
-
 ## Playable characters (4)
 
 | Character | Act variants found |
 |---|---|
 | Clown | HumanCannon, Juggling, TightRope, Trampoline, TugoWar |
-| Lee | HumanCannon, Juggling, TightRope, Trampoline |
-| Suzi | HumanCannon, Juggling, TightRope, Trampoline, TugoWar |
-| Tod | HumanCannon, Juggling, TightRope, Trampoline |
+| Rin | HumanCannon, Juggling, TightRope, Trampoline |
+| Mimi | HumanCannon, Juggling, TightRope, Trampoline, TugoWar |
+| Bram | HumanCannon, Juggling, TightRope, Trampoline |
 
 ## Acts (10)
 
-Elephant, Fire Ring, Human Cannon, Juggling, Panda, Rope (tightrope),
-Seal, Trampoline, Tug-of-War, Turtle. Each act has its own
-`Config/<act>.conf`, `Layouts/HUD/hud_<act>.arc`, and
-`Layouts/HTP/htp_<act>.arc` how-to-play panel — strong evidence each
-was a distinct minigame with bespoke UI.
+Elephant, Fire Ring, Human Cannon, Juggling, Panda, Rope (tightrope), Seal, Trampoline, Tug-of-War, Turtle.
 
 ## Animals (6)
 

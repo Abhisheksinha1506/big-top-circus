@@ -1,33 +1,16 @@
-# Big Top Circus
+# Five Act Circus
 
 ![Concept art: Under a striped big top a human cannonball soars past a tightrope walker and a ring of fire.](docs/concept-art.svg)
 
-A fan-made browser tribute to **Big Top Circus**, the unreleased Wii
-circus party game by Frontline Studios / Tradewest Games (build
-0.2.2380, ~April 2009). This project recreates the documented
-concept — a touring circus show of skill acts judged by a crowd — as
-an original browser game. It is not affiliated with the original
-developers and contains no original code or assets.
+Choose one of four performers and play a five-act show judged by the crowd.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-Big Top Circus survives only as documentation: five generated analysis
-documents quoting 214 recovered file paths from the `BTC0.2.2380.rpf`
-package. Those paths reveal four playable characters (Clown, Lee,
-Suzi, Tod), ten acts (juggling, tightrope, human cannon, trampoline,
-fire ring, elephant, seal, tug-of-war, panda, turtle), four scenes
-(Paris, New York, Backyard, Warehouse), per-act configs, and 51 UI
-layouts including per-act HUDs, how-to-play panels, and a 3-2-1-GO
-countdown.
-
-This remake implements the show-flow that evidence implies: pick a
-performer, run five acts, let the crowd judge each one, and earn an
-overall show rating. Every mechanic is an original interpretation —
-the original binaries were catalogued but never decoded.
+**Play it:** https://five-act-circus.vercel.app
 
 ## Features
 
-- **Four playable characters** — Clown, Lee, Suzi, and Tod, each with
+- **Four playable characters** — Clown, Rin, Mimi, and Bram, each with
   a distinct perk (wider juggle window, cannon power, tug-of-war pull,
   tightrope stability).
 - **Five skill acts** — Juggling (timed tosses), Tightrope
@@ -92,10 +75,7 @@ The show consists of five acts in a fixed order:
 5. **Fire ring** — five flaming hoops; jump (SPACE) through each one
    as it crosses the performer.
 
-Each act's raw score is normalized against a par value into a 0–100
-crowd meter. The final rating compares the total to the sum of pars.
-The five acts were selected from the ten catalogued in the recovered
-asset tree; the omitted acts are listed in `TODO.md`.
+Each act's raw score is normalized against a par value into a 0–100 crowd meter. The final rating compares the total to the sum of pars.
 
 ## Project structure
 
@@ -125,32 +105,10 @@ See `docs/KNOWN_ISSUES.md` and `TODO.md`. Highlights: only five of the
 ten catalogued acts are implemented, character perks are invented
 stand-ins for unrecoverable tuning, and there is no save persistence.
 
-## Background / history
-
-Big Top Circus was in development at Frontline Studios for the
-Nintendo Wii alongside its stereoscopic sibling Anaglyph 3D (processed
-separately in this project). The build analyzed here is 0.2.2380 from
-around April 2009. Two older `.wad` prototypes are referenced but
-corrupted; the package itself is absent from this archive, so all
-structural facts come from recovered path strings. See
-`wiki/02-source-and-provenance.md` for the full provenance.
-
 ## Credits
 
-- Fan remake, wiki, and documentation: game-factory contributors.
-- Source research: Hidden Palace archive records and the generated
-  `Documentation/*.docx` analysis files in the source zip.
-- Original game concept and assets: Frontline Studios / Tradewest
-  Games (unreleased; not affiliated with this project).
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for documentation and
-educational purposes. It is not affiliated with, endorsed by, or
-connected to Frontline Studios, Tradewest Games, Nintendo, or Hidden
-Palace. All code, art, and text in `game/` and `wiki/` are original
-works. No original game code, assets, or binaries are distributed.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see `LICENSE`.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

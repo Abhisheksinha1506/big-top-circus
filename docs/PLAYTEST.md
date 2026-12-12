@@ -1,4 +1,4 @@
-# Playtest Notes — Big Top Circus
+# Playtest Notes — Five Act Circus
 
 ## How to run
 

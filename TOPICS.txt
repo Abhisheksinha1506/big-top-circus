@@ -1,1 +1,7 @@
-circus,party-game,wii-prototype,fan-remake,browser-game,juggling,tightrope
+browser-game
+juggling
+party-game
+tightrope
+fan-game
+html5-canvas
+javascript

@@ -1,4 +1,4 @@
-# Build Plan — Big Top Circus
+# Build Plan — Five Act Circus
 
 ## Architecture
 
@@ -11,15 +11,6 @@ static site.
 - `js/render.js` — canvas renderer (`GF_RENDER`)
 - `js/game.js` — input + main loop shell
 - `tests/smoke.js` — Node smoke test driving the sim
-
-## Design decisions
-
-- Show-flow structure mirrors the recovered UI evidence: character
-  select → five acts → crowd judging → rating.
-- Five of the ten recovered acts implemented; the rest documented as
-  future work because their binary rules were never decoded.
-- Character perks are an original design choice standing in for the
-  unrecoverable per-character tuning.
 
 ## Verification
 

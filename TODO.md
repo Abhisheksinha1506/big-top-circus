@@ -1,7 +1,5 @@
-# TODO — Big Top Circus
+# TODO — Five Act Circus
 
-- [ ] Add remaining five recovered acts (elephant, panda, seal,
-      trampoline, turtle) once their rules are designed.
 - [ ] Add the other three scenes (Paris, New York, Backyard,
       Warehouse) as act backdrops.
 - [ ] Add the 3-2-1-GO countdown layout between acts.

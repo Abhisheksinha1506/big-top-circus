@@ -1,4 +1,4 @@
-/* render.js — canvas renderer for "Big Top Circus" remake. */
+/* render.js — canvas renderer for "Five Act Circus". */
 (function (root) {
   "use strict";
   const D = root.GF_DATA;

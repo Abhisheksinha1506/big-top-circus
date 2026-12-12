@@ -1,4 +1,4 @@
-/* sim.js — pure simulation core for "Big Top Circus" fan remake.
+/*
    Circus party engine: character select + five crowd-judged acts
    (juggle, tightrope, human cannon, tug-of-war, fire ring). No DOM. */
 (function (root) {
@@ -119,7 +119,7 @@
 
   /* ---------- TUG OF WAR ---------- */
   function stepTug(s, a, input, dt) {
-    const T = D.tug, pullMul = s.character.id === "suzi" ? 1.15 : 1;
+    const T = D.tug, pullMul = s.character.id === "mimi" ? 1.15 : 1;
     a.timeLeft -= dt;
     // player mashes left/right alternately
     if (input.leftEdge || input.rightEdge) {

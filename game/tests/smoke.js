@@ -1,4 +1,4 @@
-/* smoke.js — headless test for Big Top Circus sim. Run: node tests/smoke.js */
+/* smoke.js — headless test for Five Act Circus sim. Run: node tests/smoke.js */
 "use strict";
 require("../js/data.js");
 const { createShow, step } = require("../js/sim.js");
@@ -19,7 +19,7 @@ function run(state, inputFn, seconds) {
   return t;
 }
 
-console.log("big-top-circus smoke test");
+console.log("five-act-circus smoke test");
 
 check("createShow boots with 5 acts", () => {
   const s = createShow("clown");
@@ -79,7 +79,7 @@ check("cannon act: aim->charge->flight sequence fires", () => {
 });
 
 check("tug act: alternating mashing moves meter positive", () => {
-  const s = createShow("suzi");
+  const s = createShow("mimi");
   s.actIdx = 3; s.act = null;
   let side = 0, t = 0;
   const inp = () => {

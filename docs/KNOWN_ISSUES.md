@@ -1,4 +1,4 @@
-# Known Issues — Big Top Circus
+# Known Issues — Five Act Circus
 
 - Only 5 of the 10 catalogued acts are implemented (elephant, panda,
   seal, trampoline, turtle missing — original rules unrecoverable).

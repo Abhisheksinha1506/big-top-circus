@@ -1,4 +1,4 @@
-/* game.js — shell for "Big Top Circus" remake. */
+/* game.js — shell for "Five Act Circus". */
 (function () {
   "use strict";
   const view = GF_RENDER.init(document.getElementById("cv"));

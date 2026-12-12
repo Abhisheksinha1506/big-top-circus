@@ -1,25 +1,25 @@
-/* data.js — characters, acts, tunables for "Big Top Circus" fan remake.
+/*
    Original circus party game built on the recovered asset tree:
-   characters Clown/Lee/Suzi/Tod and acts juggling, tightrope,
+   characters Clown/Rin/Mimi/Bram and acts juggling, tightrope,
    human cannon, tug-of-war, fire ring (from Characters/* and
    Config/*.conf paths). */
 (function (root) {
   "use strict";
 
   const DATA = {
-    title: "Big Top Circus",
-    subtitle: "Wii prototype tribute — fan remake",
+    title: "Five Act Circus",
+    subtitle: "Unofficial fan game",
     characters: [
       { id: "clown", name: "CLOWN", color: "#ff8a5a", perk: "+10% juggle catch window" },
-      { id: "lee",   name: "LEE",   color: "#5aa7ff", perk: "+10% cannon power" },
-      { id: "suzi",  name: "SUZI",  color: "#ff7ab8", perk: "+15% tug-of-war pull" },
-      { id: "tod",   name: "TOD",   color: "#7ee08a", perk: "+10% tightrope stability" }
+      { id: "lee",   name: "RIN",   color: "#5aa7ff", perk: "+10% cannon power" },
+      { id: "mimi",  name: "MIMI",  color: "#ff7ab8", perk: "+15% tug-of-war pull" },
+      { id: "tod",   name: "BRAM",   color: "#7ee08a", perk: "+10% tightrope stability" }
     ],
     acts: [
       { id: "juggle",  name: "JUGGLING",      asset: "Characters/Clown/Juggling.brres",     duration: 30, par: 20 },
-      { id: "rope",    name: "TIGHTROPE",     asset: "Characters/Tod/TightRope.brres",      duration: 40, par: 30 },
-      { id: "cannon",  name: "HUMAN CANNON",  asset: "Characters/Lee/HumanCannon.brres",   attempts: 3, par: 300 },
-      { id: "tug",     name: "TUG OF WAR",    asset: "Characters/Suzi/TugoWar.brres",       duration: 30, par: 70 },
+      { id: "rope",    name: "TIGHTROPE",     asset: "Characters/Bram/TightRope.brres",      duration: 40, par: 30 },
+      { id: "cannon",  name: "HUMAN CANNON",  asset: "Characters/Rin/HumanCannon.brres",   attempts: 3, par: 300 },
+      { id: "tug",     name: "TUG OF WAR",    asset: "Characters/Mimi/TugoWar.brres",       duration: 30, par: 70 },
       { id: "firering",name: "FIRE RING",     asset: "Animals/FireRingTiger.brres",        attempts: 5, par: 500 }
     ],
     juggle: { balls: 3, gravity: 9.8, tossV: 7.5, catchY: 1.4, scorePer: 10, dropPenalty: 5, respawnDelay: 0.8 },
